@@ -99,13 +99,14 @@ export async function POST(request: NextRequest) {
             return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
         }
 
-        const { nickname, content, linked_work_id, participate_in_winter_letter_storage } = body;
+        const { nickname, content, linked_work_id } = body;
 
         const { error } = await supabase.rpc('create_radio_message', {
             p_nickname: nickname,
             p_content: content,
             p_linked_work_id: linked_work_id ?? null,
-            p_participate_in_winter_letter_storage: participate_in_winter_letter_storage === true
+            // 活动已结束，旧页面提交的报名参数也不再生效。
+            p_participate_in_winter_letter_storage: false
         });
         if (error) throw error;
 
