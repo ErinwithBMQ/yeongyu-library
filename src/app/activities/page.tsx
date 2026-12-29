@@ -16,6 +16,24 @@ interface PastActivity {
 // 在这里维护往期活动列表
 const PAST_ACTIVITIES: PastActivity[] = [
     {
+        id: '20261226',
+        title: 'My love My everything 准奎冬日联产',
+        description: 'My love My everything 你的存在代替万物成为我的星月',
+        date: '2026.12.26',
+        link: 'https://weibo.com/8339795302/RxUbDk30P',
+        coverText: '封面图',
+        coverImage: '/activities/20261226.jpg'
+    },
+    {
+        id: '20261225',
+        title: '第三十二日 准奎圣诞联产',
+        description: '月光之下的天地一片苍白 他们站在世界的中心 感受着雪花飘落在自己的身上 聆听着彼此的呼吸声',
+        date: '2026.12.25',
+        link: 'https://weibo.com/4055383992/RxDVvyLAg',
+        coverText: '封面图',
+        coverImage: '/activities/20261225.jpg'
+    },
+    {
         id: '20260314',
         title: '春日浪漫 准奎0314联产活动',
         description: '春日、樱花，还有我们💞 —— 本次春日列车之旅，感谢你的同行。',
@@ -96,69 +114,9 @@ export default function ActivitiesPage() {
                 <h1 className="text-2xl font-bold text-bamguet-dark">联产活动</h1>
             </header>
             <div className="border-b border-gray-200 my-5"></div>
-            {/* 正在进行 */}
-            <section className="space-y-6">
-                <div className="flex items-center gap-2 text-xl font-bold text-bamguet-dark border-l-4 border-bamguet pl-3">
-                    <span className="animate-pulse">🔥</span>
-                    <h2>正在进行</h2>
-                </div>
-
-                {/* 如果没有活动，可以显示这个 */}
-                <div className="p-8 text-center bg-gray-50 rounded-2xl border border-gray-100 text-gray-500">
-                    目前暂时没有正在进行的联产活动哦，去看看往期回顾吧~
-                </div>
-
-                {/* 活动卡片示例 (注释掉，后续有新活动可直接解除注释使用)
-                <div className="bg-gradient-to-br from-bamguet-light to-white rounded-3xl p-6 sm:p-8 border border-bamguet/20 flex flex-col md:flex-row gap-10 items-center">
-                    <div className="w-full md:w-1/4 aspect-square bg-white rounded-xl flex items-center justify-center text-bamguet-dark/30 font-bold text-xl overflow-hidden relative">
-                        <Image
-                            src="/activities/替换为你的海报.png"
-                            alt="活动海报"
-                            fill
-                            className="object-cover"
-                            sizes="(max-width: 768px) 100vw, 33vw"
-                            priority
-                        />
-                    </div>
-                    <div className="flex-1 space-y-4 text-center md:text-left">
-                        <div className="inline-block px-3 py-1 rounded-full bg-bamguet text-white text-sm font-medium">
-                            活动标签
-                        </div>
-                        <h3 className="text-2xl font-bold text-gray-800">
-                            这里填写活动名称
-                        </h3>
-                        <p className="text-gray-600 leading-relaxed">
-                            这里填写活动文案...
-                        </p>
-
-                        <div className="flex flex-wrap gap-4 justify-center md:justify-start pt-2">
-                            <div className="flex items-center gap-2 text-gray-500 text-sm">
-                                <Calendar className="w-4 h-4" />
-                                <span>202x.xx.xx</span>
-                            </div>
-                        </div>
-
-                        <div className="pt-4">
-                            <a
-                                href="#"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 px-6 py-3 bg-bamguet-dark text-white rounded-xl hover:brightness-110 transition-all font-medium"
-                            >
-                                查看详情
-                                <ExternalLink className="w-4 h-4" />
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                */}
-            </section>
-
+            
             {/* 往期回顾 */}
             <section className="space-y-6">
-                <div className="flex items-center gap-2 text-xl font-bold text-gray-700 border-l-4 border-gray-300 pl-3">
-                    <h2>往期回顾</h2>
-                </div>
                 <div className='text-gray-500 text-sm'>统计时间点为2024年向后</div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
